@@ -1,3 +1,22 @@
+/* element selector */
+/* div {
+    background-color: yellow;
+    color: blue;
+    font-size: 24px;
+} */
+ /* id selectors */
+ #demo
+ {
+    color: blue;
+    background-color: wheat;
+    font-size: 24px;
+ }
+
+ #demo1
+ {
+    font-size: 24px;
+ }
+
 /* class selector */
 .test{
     color: tomato;
@@ -8,12 +27,13 @@
 .test3{
     font-size: 32px;
 }
-test4{
+
+.test4{
     font-family: monospace;
 }
 
 /* group selectors */
-p,a,h4,span,#artblock{
+p, a, h4, span, #artBlock{
     color: red;
     background-color: yellow;
 }
